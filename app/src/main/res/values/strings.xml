@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">SergioFernandezDeValderramaExamen2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="compartir">Compartir</string>
+    <string name="modificar">Modificar</string>
+    <string name="reducir">Reducir</string>
+    <string name="a_adir_nuevo_producto">Añadir Nuevo Producto</string>
+    <string name="nombre_del_producto">Nombre del Producto</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="fecha_de_caducidad_dd_mm_aaaa">Fecha de Caducidad (dd/mm/aaaa)</string>
+    <string name="guardar">Guardar</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="cantidad_prducto">Cantidad:</string>
+    <string name="nombre">Nombre:</string>
+    <string name="fecha">Fecha:</string>
+    <string name="productos_caducados">Productos Caducados</string>
+    <string name="a_adir_producto">Añadir Producto</string>
+    <string name="productos">Productos</string>
+</resources>

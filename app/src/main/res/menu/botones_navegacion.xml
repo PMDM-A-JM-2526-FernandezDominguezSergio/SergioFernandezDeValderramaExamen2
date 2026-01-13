@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+
+    <item
+        android:id="@+id/caducados"
+        android:title="@string/productos_caducados" />
+
+    <item
+        android:id="@+id/addProducto"
+        android:title="@string/a_adir_producto" />
+
+    <item
+        android:id="@+id/producto"
+        android:title="@string/productos" />
+
+</menu>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SergioFernandezDeValderramaExamen2</string>
+    <string name="eliminar">Delete</string>
+    <string name="compartir">Share</string>
+    <string name="modificar">Modify</string>
+    <string name="reducir">Reduce</string>
+    <string name="a_adir_nuevo_producto">Add new product</string>
+    <string name="nombre_del_producto">Name</string>
+    <string name="cantidad">Cuantiti</string>
+    <string name="fecha_de_caducidad_dd_mm_aaaa">Date</string>
+    <string name="guardar">Save</string>
+    <string name="limpiar">Clean</string>
+    <string name="cantidad_prducto">Cuantiti</string>
+    <string name="nombre">Name</string>
+    <string name="fecha">Date</string>
+    <string name="productos_caducados">Lapsed product</string>
+    <string name="a_adir_producto">Add product</string>
+    <string name="productos">Product</string>
+</resources>
